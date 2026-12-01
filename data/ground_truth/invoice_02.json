@@ -1,0 +1,24 @@
+{
+  "invoice_number": "FAC-2026-0102",
+  "issue_date": "2026-01-22",
+  "vendor_name": "Huilerie Sfaxienne El Baraka / معصرة البركة بصفاقس",
+  "vendor_tax_id": "0945123K/A/M/001",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "Huile d'olive vierge extra 5L / زيت زيتون بكر ممتاز 5 لتر",
+      "quantity": 12.0,
+      "unit_price": 92.5,
+      "line_total": 1110.0
+    },
+    {
+      "description": "Olives de table conditionnées / زيتون مائدة معلب",
+      "quantity": 20.0,
+      "unit_price": 14.25,
+      "line_total": 285.0
+    }
+  ],
+  "subtotal_ht": 1395.0,
+  "tax_tva": 97.65,
+  "total_ttc": 1492.65
+}

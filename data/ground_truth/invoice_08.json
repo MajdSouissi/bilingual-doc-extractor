@@ -1,0 +1,24 @@
+{
+  "invoice_number": "2026-0412-FA",
+  "issue_date": "2026-04-12",
+  "vendor_name": "مؤسسة الجنوب للنقل واللوجستيك",
+  "vendor_tax_id": "0891234/D/A/C/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "نقل بضائع صفاقس - تونس",
+      "quantity": 2.0,
+      "unit_price": 540.0,
+      "line_total": 1080.0
+    },
+    {
+      "description": "تخزين ومناولة بالمستودع",
+      "quantity": 1.0,
+      "unit_price": 210.0,
+      "line_total": 210.0
+    }
+  ],
+  "subtotal_ht": 1290.0,
+  "tax_tva": 167.7,
+  "total_ttc": 1457.7
+}

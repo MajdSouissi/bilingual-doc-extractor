@@ -1,0 +1,24 @@
+{
+  "invoice_number": "2026-0603-FA",
+  "issue_date": "2026-06-03",
+  "vendor_name": "الشركة الفلاحية الخضراء",
+  "vendor_tax_id": "1098765/J/N/P/001",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "بذور قمح صلب ممتازة (قنطار)",
+      "quantity": 8.0,
+      "unit_price": 165.0,
+      "line_total": 1320.0
+    },
+    {
+      "description": "أسمدة عضوية طبيعية (كيس)",
+      "quantity": 15.0,
+      "unit_price": 44.0,
+      "line_total": 660.0
+    }
+  ],
+  "subtotal_ht": 1980.0,
+  "tax_tva": 138.6,
+  "total_ttc": 2118.6
+}

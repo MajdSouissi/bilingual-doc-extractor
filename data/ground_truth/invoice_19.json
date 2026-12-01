@@ -1,0 +1,24 @@
+{
+  "invoice_number": "2026-0915-FA",
+  "issue_date": "2026-09-15",
+  "vendor_name": "شركة الأمل للتجارة العامة",
+  "vendor_tax_id": "1458920/X/Z/M/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "مستلزمات كهربائية صناعية",
+      "quantity": 5.0,
+      "unit_price": 190.0,
+      "line_total": 950.0
+    },
+    {
+      "description": "كابلات نحاسية معزولة (لفة)",
+      "quantity": 3.0,
+      "unit_price": 275.0,
+      "line_total": 825.0
+    }
+  ],
+  "subtotal_ht": 1775.0,
+  "tax_tva": 337.25,
+  "total_ttc": 2112.25
+}

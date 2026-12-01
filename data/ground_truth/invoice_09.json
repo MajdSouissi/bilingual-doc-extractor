@@ -1,0 +1,24 @@
+{
+  "invoice_number": "2026-0428-FA",
+  "issue_date": "2026-04-28",
+  "vendor_name": "شركة المتوسط للنسيج والخياطة",
+  "vendor_tax_id": "1267845/F/D/M/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "أقمصة قطنية رجالية",
+      "quantity": 50.0,
+      "unit_price": 28.5,
+      "line_total": 1425.0
+    },
+    {
+      "description": "سراويل عمل مهنية",
+      "quantity": 30.0,
+      "unit_price": 42.0,
+      "line_total": 1260.0
+    }
+  ],
+  "subtotal_ht": 2685.0,
+  "tax_tva": 510.15,
+  "total_ttc": 3195.15
+}

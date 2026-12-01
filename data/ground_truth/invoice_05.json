@@ -1,0 +1,24 @@
+{
+  "invoice_number": "FAC-2026-0304",
+  "issue_date": "2026-03-04",
+  "vendor_name": "Tunis Print & Packaging / مطبعة تونس والتغليف",
+  "vendor_tax_id": "1620481/B/A/M/002",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "Boîtes carton personnalisées / علب كرتونية مطبوعة",
+      "quantity": 500.0,
+      "unit_price": 1.35,
+      "line_total": 675.0
+    },
+    {
+      "description": "Étiquettes adhésives rouleau / ملصقات لاصقة",
+      "quantity": 10.0,
+      "unit_price": 48.0,
+      "line_total": 480.0
+    }
+  ],
+  "subtotal_ht": 1155.0,
+  "tax_tva": 219.45,
+  "total_ttc": 1374.45
+}

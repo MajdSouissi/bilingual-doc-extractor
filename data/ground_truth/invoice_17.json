@@ -1,0 +1,24 @@
+{
+  "invoice_number": "FAC-2026-0825",
+  "issue_date": "2026-08-25",
+  "vendor_name": "Librairie Al Kitab / مكتبة الكتاب",
+  "vendor_tax_id": "0782341/T/B/C/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "Ouvrages universitaires économie / كتب جامعية في الاقتصاد",
+      "quantity": 18.0,
+      "unit_price": 36.5,
+      "line_total": 657.0
+    },
+    {
+      "description": "Dictionnaires bilingues Arabe-Français / قواميس عربي فرنسي",
+      "quantity": 10.0,
+      "unit_price": 48.0,
+      "line_total": 480.0
+    }
+  ],
+  "subtotal_ht": 1137.0,
+  "tax_tva": 79.59,
+  "total_ttc": 1216.59
+}

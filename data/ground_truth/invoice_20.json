@@ -1,0 +1,24 @@
+{
+  "invoice_number": "FAC-2026-1002",
+  "issue_date": "2026-10-02",
+  "vendor_name": "Tunisie Sécurité Incendie / تونس للسلامة من الحرائق",
+  "vendor_tax_id": "1663410/Y/A/M/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "Extincteur CO2 5kg / مطفأة حريق 5 كغ",
+      "quantity": 4.0,
+      "unit_price": 165.0,
+      "line_total": 660.0
+    },
+    {
+      "description": "Maintenance annuelle alarme / صيانة سنوية لجهاز الإنذار",
+      "quantity": 1.0,
+      "unit_price": 240.0,
+      "line_total": 240.0
+    }
+  ],
+  "subtotal_ht": 905.0,
+  "tax_tva": 171.95,
+  "total_ttc": 1076.95
+}

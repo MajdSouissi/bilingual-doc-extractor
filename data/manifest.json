@@ -1,0 +1,211 @@
+{
+  "count": 20,
+  "invoices": [
+    {
+      "id": "invoice_01",
+      "layout": "french_dominant",
+      "clean_image": "data/clean/invoice_01.png",
+      "ground_truth": "data/ground_truth/invoice_01.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_02",
+      "layout": "french_dominant",
+      "clean_image": "data/clean/invoice_02.png",
+      "ground_truth": "data/ground_truth/invoice_02.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_03",
+      "layout": "french_dominant",
+      "clean_image": "data/clean/invoice_03.png",
+      "ground_truth": "data/ground_truth/invoice_03.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_04",
+      "layout": "french_dominant",
+      "clean_image": "data/clean/invoice_04.png",
+      "ground_truth": "data/ground_truth/invoice_04.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_05",
+      "layout": "french_dominant",
+      "clean_image": "data/clean/invoice_05.png",
+      "ground_truth": "data/ground_truth/invoice_05.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_06",
+      "layout": "french_dominant",
+      "clean_image": "data/clean/invoice_06.png",
+      "ground_truth": "data/ground_truth/invoice_06.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_07",
+      "layout": "arabic_dominant",
+      "clean_image": "data/clean/invoice_07.png",
+      "ground_truth": "data/ground_truth/invoice_07.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_08",
+      "layout": "arabic_dominant",
+      "clean_image": "data/clean/invoice_08.png",
+      "ground_truth": "data/ground_truth/invoice_08.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_09",
+      "layout": "arabic_dominant",
+      "clean_image": "data/clean/invoice_09.png",
+      "ground_truth": "data/ground_truth/invoice_09.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_10",
+      "layout": "arabic_dominant",
+      "clean_image": "data/clean/invoice_10.png",
+      "ground_truth": "data/ground_truth/invoice_10.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_11",
+      "layout": "arabic_dominant",
+      "clean_image": "data/clean/invoice_11.png",
+      "ground_truth": "data/ground_truth/invoice_11.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_12",
+      "layout": "arabic_dominant",
+      "clean_image": "data/clean/invoice_12.png",
+      "ground_truth": "data/ground_truth/invoice_12.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_13",
+      "layout": "bilingual_split",
+      "clean_image": "data/clean/invoice_13.png",
+      "ground_truth": "data/ground_truth/invoice_13.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_14",
+      "layout": "bilingual_split",
+      "clean_image": "data/clean/invoice_14.png",
+      "ground_truth": "data/ground_truth/invoice_14.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_15",
+      "layout": "bilingual_split",
+      "clean_image": "data/clean/invoice_15.png",
+      "ground_truth": "data/ground_truth/invoice_15.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_16",
+      "layout": "bilingual_split",
+      "clean_image": "data/clean/invoice_16.png",
+      "ground_truth": "data/ground_truth/invoice_16.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_17",
+      "layout": "bilingual_split",
+      "clean_image": "data/clean/invoice_17.png",
+      "ground_truth": "data/ground_truth/invoice_17.json",
+      "is_edge_case": false,
+      "edge_case_type": null,
+      "edge_case_description": null,
+      "expected_validation_codes": []
+    },
+    {
+      "id": "invoice_18",
+      "layout": "french_dominant",
+      "clean_image": "data/clean/invoice_18.png",
+      "ground_truth": "data/ground_truth/invoice_18.json",
+      "is_edge_case": true,
+      "edge_case_type": "total_ttc_mismatch",
+      "edge_case_description": "total_ttc is inflated by +10.000 TND compared to subtotal_ht + tax_tva",
+      "expected_validation_codes": [
+        "TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "id": "invoice_19",
+      "layout": "arabic_dominant",
+      "clean_image": "data/clean/invoice_19.png",
+      "ground_truth": "data/ground_truth/invoice_19.json",
+      "is_edge_case": true,
+      "edge_case_type": "invalid_matricule_fiscal",
+      "edge_case_description": "vendor_tax_id has invalid TVA code 'Z' (not in A/B/P/D/N)",
+      "expected_validation_codes": [
+        "INVALID_TAX_ID"
+      ]
+    },
+    {
+      "id": "invoice_20",
+      "layout": "bilingual_split",
+      "clean_image": "data/clean/invoice_20.png",
+      "ground_truth": "data/ground_truth/invoice_20.json",
+      "is_edge_case": true,
+      "edge_case_type": "subtotal_ht_mismatch",
+      "edge_case_description": "subtotal_ht differs from sum of line_items by +5.000 TND",
+      "expected_validation_codes": [
+        "LINE_ITEMS_SUM_MISMATCH"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "invoice_number": "2026-0519-FA",
+  "issue_date": "2026-05-19",
+  "vendor_name": "تونس للبرمجيات والشبكات",
+  "vendor_tax_id": "1445012W/A/M/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "تركيب شبكة ألياف بصرية",
+      "quantity": 1.0,
+      "unit_price": 1450.0,
+      "line_total": 1450.0
+    },
+    {
+      "description": "موزع شبكة Cisco 24 منفذ",
+      "quantity": 2.0,
+      "unit_price": 890.0,
+      "line_total": 1780.0
+    },
+    {
+      "description": "عقد صيانة ربع سنوي",
+      "quantity": 1.0,
+      "unit_price": 350.0,
+      "line_total": 350.0
+    }
+  ],
+  "subtotal_ht": 3580.0,
+  "tax_tva": 680.2,
+  "total_ttc": 4260.2
+}

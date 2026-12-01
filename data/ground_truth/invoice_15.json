@@ -1,0 +1,24 @@
+{
+  "invoice_number": "FAC-2026-0720",
+  "issue_date": "2026-07-20",
+  "vendor_name": "Cabinet Conseil Zitouna / مكتب استشارات الزيتونة",
+  "vendor_tax_id": "1674520/P/A/E/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "Audit fiscal annuel / تدقيق جبائي سنوي",
+      "quantity": 1.0,
+      "unit_price": 2400.0,
+      "line_total": 2400.0
+    },
+    {
+      "description": "Rédaction rapport bilingue / إعداد تقرير ثنائي اللغة",
+      "quantity": 1.0,
+      "unit_price": 650.0,
+      "line_total": 650.0
+    }
+  ],
+  "subtotal_ht": 3050.0,
+  "tax_tva": 396.5,
+  "total_ttc": 3446.5
+}

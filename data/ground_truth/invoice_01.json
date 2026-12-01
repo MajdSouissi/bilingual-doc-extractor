@@ -1,0 +1,30 @@
+{
+  "invoice_number": "FAC-2026-0101",
+  "issue_date": "2026-01-14",
+  "vendor_name": "Société Carthage Solutions / شركة قرطاج للحلول",
+  "vendor_tax_id": "1482930/R/A/M/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "Développement module facturation / تطوير وحدة الفوترة",
+      "quantity": 1.0,
+      "unit_price": 1850.0,
+      "line_total": 1850.0
+    },
+    {
+      "description": "Formation utilisateurs / تكوين المستخدمين",
+      "quantity": 2.0,
+      "unit_price": 420.0,
+      "line_total": 840.0
+    },
+    {
+      "description": "Support annuel / دعم فني سنوي",
+      "quantity": 1.0,
+      "unit_price": 650.0,
+      "line_total": 650.0
+    }
+  ],
+  "subtotal_ht": 3340.0,
+  "tax_tva": 634.6,
+  "total_ttc": 3974.6
+}

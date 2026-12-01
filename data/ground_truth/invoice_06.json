@@ -1,0 +1,30 @@
+{
+  "invoice_number": "FAC-2026-0319",
+  "issue_date": "2026-03-19",
+  "vendor_name": "Maghreb Solar Energy / الطاقة الشمسية المغاربية",
+  "vendor_tax_id": "1734890P/A/M/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "Panneau photovoltaïque 550W / لوح شمسي 550 واط",
+      "quantity": 6.0,
+      "unit_price": 460.0,
+      "line_total": 2760.0
+    },
+    {
+      "description": "Onduleur hybride 5kVA / محول طاقة هجين",
+      "quantity": 1.0,
+      "unit_price": 2150.0,
+      "line_total": 2150.0
+    },
+    {
+      "description": "Câblage & pose / أسلاك وتركيب",
+      "quantity": 1.0,
+      "unit_price": 380.0,
+      "line_total": 380.0
+    }
+  ],
+  "subtotal_ht": 5290.0,
+  "tax_tva": 687.7,
+  "total_ttc": 5977.7
+}

@@ -1,0 +1,4206 @@
+[
+  {
+    "doc_id": "invoice_01",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9619,
+    "latency_ms": 26454.86,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0101",
+      "issue_date": "2026-01-14",
+      "vendor_name": "Société Carthage Solutions / شركة قرطاج للحلول",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Développement module facturation / تطوير وحدة الفوترة",
+          "quantity": 1.0,
+          "unit_price": 1850.0,
+          "line_total": 1850.0
+        },
+        {
+          "description": "Formation utilisateurs / تكوين المستخدمين",
+          "quantity": 2.0,
+          "unit_price": 420.0,
+          "line_total": 840.0
+        },
+        {
+          "description": "Support annuel / دعم فني سنوي",
+          "quantity": 1.0,
+          "unit_price": 650.0,
+          "line_total": 650.0
+        }
+      ],
+      "subtotal_ht": 3340.0,
+      "tax_tva": 634.6,
+      "total_ttc": 3974.6
+    }
+  },
+  {
+    "doc_id": "invoice_02",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9592,
+    "latency_ms": 13193.3,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0102",
+      "issue_date": "2026-01-22",
+      "vendor_name": "Huilerie Sfaxienne Baraka",
+      "vendor_tax_id": "0945123/K/A/M/001",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Huile d'olive vierge extra 5L",
+          "quantity": 12.0,
+          "unit_price": 92.5,
+          "line_total": 1110.0
+        },
+        {
+          "description": "Olives de table conditionnées",
+          "quantity": 20.0,
+          "unit_price": 14.25,
+          "line_total": 285.0
+        }
+      ],
+      "subtotal_ht": 1395.0,
+      "tax_tva": 97.65,
+      "total_ttc": 1492.65
+    }
+  },
+  {
+    "doc_id": "invoice_03",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9715,
+    "latency_ms": 15003.15,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0205",
+      "issue_date": "2026-02-03",
+      "vendor_name": "مقاولات بن صالح للأشغال",
+      "vendor_tax_id": "1156789/H/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "إسمنت بورتلاند 50 کغ",
+          "quantity": 40.0,
+          "unit_price": 18.75,
+          "line_total": 750.0
+        },
+        {
+          "description": "حديد تسليح 12 مم",
+          "quantity": 25.0,
+          "unit_price": 29.4,
+          "line_total": 735.0
+        },
+        {
+          "description": "نقل إلى الحضيرة",
+          "quantity": 1.0,
+          "unit_price": 140.0,
+          "line_total": 140.0
+        }
+      ],
+      "subtotal_ht": 1625.0,
+      "tax_tva": 308.75,
+      "total_ttc": 1933.75
+    }
+  },
+  {
+    "doc_id": "invoice_04",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9704,
+    "latency_ms": 12998.98,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[INVALID_TAX_ID] vendor_tax_id '1390452' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0218",
+      "issue_date": "2026-02-11",
+      "vendor_name": "Centre Urbain Nord, 1082 Tunis",
+      "vendor_tax_id": "1390452",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Équipement diagnostic portable",
+          "quantity": 2.0,
+          "unit_price": 780.0,
+          "line_total": 1560.0
+        },
+        {
+          "description": "Consommables stériles (lot)",
+          "quantity": 5.0,
+          "unit_price": 64.5,
+          "line_total": 322.5
+        }
+      ],
+      "subtotal_ht": 1882.5,
+      "tax_tva": 131.775,
+      "total_ttc": 2014.275
+    }
+  },
+  {
+    "doc_id": "invoice_05",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9676,
+    "latency_ms": 13955.93,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1155000.000) != subtotal_ht (1155.000); diff=1153845.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "N°FAC-2026-0304",
+      "issue_date": "2026-03-04",
+      "vendor_name": "Tunis Print & Packaging / مطبعة تونس والتغليف",
+      "vendor_tax_id": "1620481/R/A/M/002",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Boïtes carton personnalisées / علب كرتونية مطبوعة",
+          "quantity": 500.0,
+          "unit_price": 1350.0,
+          "line_total": 675000.0
+        },
+        {
+          "description": "Étiquettes adhésives rouleau / ملصقات لاصقة",
+          "quantity": 10.0,
+          "unit_price": 48000.0,
+          "line_total": 480000.0
+        }
+      ],
+      "subtotal_ht": 1155.0,
+      "tax_tva": 219.45,
+      "total_ttc": 1374.45
+    }
+  },
+  {
+    "doc_id": "invoice_06",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9683,
+    "latency_ms": 14900.16,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0319",
+      "issue_date": "2026-03-19",
+      "vendor_name": "الحريف",
+      "vendor_tax_id": "1734890/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Panneau photovoltaïque 550W / طلوح شمسي 550 و",
+          "quantity": 6.0,
+          "unit_price": 460.0,
+          "line_total": 2760.0
+        },
+        {
+          "description": "Onduleur hybride 5kA/ محول طاقة هجين",
+          "quantity": 1.0,
+          "unit_price": 2150.0,
+          "line_total": 2150.0
+        },
+        {
+          "description": "Cäblage & pose / أسلاك وترکيب",
+          "quantity": 1.0,
+          "unit_price": 380.0,
+          "line_total": 380.0
+        }
+      ],
+      "subtotal_ht": 5290.0,
+      "tax_tva": 687.7,
+      "total_ttc": 5977.7
+    }
+  },
+  {
+    "doc_id": "invoice_07",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9632,
+    "latency_ms": 13898.7,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (7320.000) + tax_tva (639.350) != total_ttc (4004.350); diff=3955.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (3365.000) != subtotal_ht (7320.000); diff=3955.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "2026-0401-FA",
+      "issue_date": "2026-04-02",
+      "vendor_name": "شركة النور - شارع محمد الخامس، 1002 تونس",
+      "vendor_tax_id": "1548291/C/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "مكتب إداري خشب زان",
+          "quantity": 3.0,
+          "unit_price": 620.0,
+          "line_total": 1860.0
+        },
+        {
+          "description": "كرسي دواد مريح",
+          "quantity": 4.0,
+          "unit_price": 245.0,
+          "line_total": 980.0
+        },
+        {
+          "description": "ورق طباعة A4 (صندوق)",
+          "quantity": 10.0,
+          "unit_price": 52.5,
+          "line_total": 525.0
+        }
+      ],
+      "subtotal_ht": 7320.0,
+      "tax_tva": 639.35,
+      "total_ttc": 4004.35
+    }
+  },
+  {
+    "doc_id": "invoice_08",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9611,
+    "latency_ms": 12893.7,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (540) * unit_price (1080.000) != line_total (163200.000); diff=420000.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (207300.000) != subtotal_ht (1570.000); diff=205730.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "2026-0412-FA",
+      "issue_date": "2026-04-12",
+      "vendor_name": "شركة الشركة التونسية للكيمياء Tunisienne",
+      "vendor_tax_id": "0891234/D/A/C/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "نقل بضائع صفاقس - تونس",
+          "quantity": 540.0,
+          "unit_price": 1080.0,
+          "line_total": 163200.0
+        },
+        {
+          "description": "تخزين ومناولة بالمستودع",
+          "quantity": 210.0,
+          "unit_price": 210.0,
+          "line_total": 44100.0
+        }
+      ],
+      "subtotal_ht": 1570.0,
+      "tax_tva": 167.7,
+      "total_ttc": 1737.7
+    }
+  },
+  {
+    "doc_id": "invoice_09",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9651,
+    "latency_ms": 12747.74,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (2685.000) != subtotal_ht (510.150); diff=2174.850"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "2026-0428-FA",
+      "issue_date": "2026-04-28",
+      "vendor_name": "شركة المتوسط للنسيج",
+      "vendor_tax_id": "1267845/F/D/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "أقمصة قطنية رجالية",
+          "quantity": 50.0,
+          "unit_price": 28.5,
+          "line_total": 1425.0
+        },
+        {
+          "description": "سراويل عمل مهنية",
+          "quantity": 30.0,
+          "unit_price": 42.0,
+          "line_total": 1260.0
+        }
+      ],
+      "subtotal_ht": 510.15,
+      "tax_tva": 195.15,
+      "total_ttc": 705.3
+    }
+  },
+  {
+    "doc_id": "invoice_10",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.956,
+    "latency_ms": 12872.0,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (1250.000) + tax_tva (78.400) != total_ttc (198.400); diff=1130.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1120.000) != subtotal_ht (1250.000); diff=130.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "2026-0507-FA",
+      "issue_date": "2026-05-07",
+      "vendor_name": "الياسمين | وحلويات | مخبز",
+      "vendor_tax_id": "1823409/G/P/C/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "حلويات تقليدية تونسية (كغ)",
+          "quantity": 15.0,
+          "unit_price": 58.0,
+          "line_total": 870.0
+        },
+        {
+          "description": "فطائر وخبز خاص للمناسبات",
+          "quantity": 20.0,
+          "unit_price": 12.5,
+          "line_total": 250.0
+        }
+      ],
+      "subtotal_ht": 1250.0,
+      "tax_tva": 78.4,
+      "total_ttc": 198.4
+    }
+  },
+  {
+    "doc_id": "invoice_11",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9533,
+    "latency_ms": 14021.06,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (3580.000) != subtotal_ht (8730.000); diff=5150.000",
+      "[INVALID_TAX_ID] vendor_tax_id '144501/A/M/0' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "2026-0519-FA",
+      "issue_date": "2026-05-19",
+      "vendor_name": "القطب التكنولوجي الغزالة، 20 أريانة",
+      "vendor_tax_id": "144501/A/M/0",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "تركيب شبكة ألياف بصرية",
+          "quantity": 1.0,
+          "unit_price": 1450.0,
+          "line_total": 1450.0
+        },
+        {
+          "description": "موزع شبكة Cisco 24 منفذ",
+          "quantity": 2.0,
+          "unit_price": 890.0,
+          "line_total": 1780.0
+        },
+        {
+          "description": "عقد صيانة ربع سنوي",
+          "quantity": 1.0,
+          "unit_price": 350.0,
+          "line_total": 350.0
+        }
+      ],
+      "subtotal_ht": 8730.0,
+      "tax_tva": 680.2,
+      "total_ttc": 9410.2
+    }
+  },
+  {
+    "doc_id": "invoice_12",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9557,
+    "latency_ms": 13036.11,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (1458.600) + tax_tva (138.600) != total_ttc (2118.600); diff=521.400",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1980.000) != subtotal_ht (1458.600); diff=521.400",
+      "[INVALID_TAX_ID] vendor_tax_id '19875/R/A/M/001' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "2026-0603-FA",
+      "issue_date": "2026-06-03",
+      "vendor_name": "الشركة الفلاحية الخضراء / التعاونية الفلاحية الخير",
+      "vendor_tax_id": "19875/R/A/M/001",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "بذور قمح صلب ممتازة (قنطار)",
+          "quantity": 8.0,
+          "unit_price": 165.0,
+          "line_total": 1320.0
+        },
+        {
+          "description": "أسمدة عضوية طبيعية (كيس)",
+          "quantity": 15.0,
+          "unit_price": 44.0,
+          "line_total": 660.0
+        }
+      ],
+      "subtotal_ht": 1458.6,
+      "tax_tva": 138.6,
+      "total_ttc": 2118.6
+    }
+  },
+  {
+    "doc_id": "invoice_13",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9356,
+    "latency_ms": 13810.14,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[INVALID_TAX_ID] vendor_tax_id '1598342' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0614",
+      "issue_date": "2026-06-14",
+      "vendor_name": "LETالحريف",
+      "vendor_tax_id": "1598342",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Vidéoprojecteur HD / جهاز عرض رقمي",
+          "quantity": 2.0,
+          "unit_price": 1320.0,
+          "line_total": 2640.0
+        },
+        {
+          "description": "شاشة عرض جدارية /cran de projection muralغ",
+          "quantity": 2.0,
+          "unit_price": 260.0,
+          "line_total": 520.0
+        }
+      ],
+      "subtotal_ht": 3160.0,
+      "tax_tva": 600.4,
+      "total_ttc": 3760.4
+    }
+  },
+  {
+    "doc_id": "invoice_14",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9538,
+    "latency_ms": 14948.99,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[INVALID_TAX_ID] vendor_tax_id '1312098' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0701",
+      "issue_date": "2026-07-01",
+      "vendor_name": "شركة كراء السيارات تونس",
+      "vendor_tax_id": "1312098",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "تغيير الزيتوالمصافي",
+          "quantity": 4.0,
+          "unit_price": 145.0,
+          "line_total": 580.0
+        },
+        {
+          "description": "صفائح فرامل",
+          "quantity": 2.0,
+          "unit_price": 118.5,
+          "line_total": 237.0
+        },
+        {
+          "description": "يد عاملة ميكانيكية",
+          "quantity": 3.0,
+          "unit_price": 65.0,
+          "line_total": 195.0
+        }
+      ],
+      "subtotal_ht": 1012.0,
+      "tax_tva": 192.28,
+      "total_ttc": 1204.28
+    }
+  },
+  {
+    "doc_id": "invoice_15",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.948,
+    "latency_ms": 13462.14,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0720",
+      "issue_date": "2026-07-20",
+      "vendor_name": "مجموعة أطلس الصناعية",
+      "vendor_tax_id": "1674520/P/A/E/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Audit fiscal annuel /تدقيق جبائي سنوي",
+          "quantity": 1.0,
+          "unit_price": 2400.0,
+          "line_total": 2400.0
+        },
+        {
+          "description": "Rédaction rapport bilingue / إعداد تقرير ثنائي اللغة",
+          "quantity": 1.0,
+          "unit_price": 650.0,
+          "line_total": 650.0
+        }
+      ],
+      "subtotal_ht": 3050.0,
+      "tax_tva": 396.5,
+      "total_ttc": 3446.5
+    }
+  },
+  {
+    "doc_id": "invoice_16",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9608,
+    "latency_ms": 13929.98,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0808",
+      "issue_date": "2026-08-08",
+      "vendor_name": "Restaurant Le Pirée /الحريف",
+      "vendor_tax_id": "1409821/Q/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Climatiseur Split 18000 BTU / وحدة المكيف هواء 18000",
+          "quantity": 2.0,
+          "unit_price": 1790.0,
+          "line_total": 3580.0
+        },
+        {
+          "description": "Installation & mise en service / تركيب وتشغیل",
+          "quantity": 2.0,
+          "unit_price": 180.0,
+          "line_total": 360.0
+        }
+      ],
+      "subtotal_ht": 3940.0,
+      "tax_tva": 748.6,
+      "total_ttc": 4688.6
+    }
+  },
+  {
+    "doc_id": "invoice_17",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9455,
+    "latency_ms": 13492.28,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1137000.000) != subtotal_ht (1137.000); diff=1135863.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0825",
+      "issue_date": "2026-08-25",
+      "vendor_name": "مكتبةالكتاب تر",
+      "vendor_tax_id": "0782341/T/B/C/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Ouvrages universitaires économie",
+          "quantity": 18.0,
+          "unit_price": 36500.0,
+          "line_total": 657000.0
+        },
+        {
+          "description": "Dictionnaires bilingues Arabe-Frangais",
+          "quantity": 10.0,
+          "unit_price": 48000.0,
+          "line_total": 480000.0
+        }
+      ],
+      "subtotal_ht": 1137.0,
+      "tax_tva": 79.59,
+      "total_ttc": 1216.59
+    }
+  },
+  {
+    "doc_id": "invoice_18",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9747,
+    "latency_ms": 13520.91,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (2350.000) + tax_tva (446.500) != total_ttc (2806.500); diff=10.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0903",
+      "issue_date": "2026-09-03",
+      "vendor_name": "Délice Distribution Tunisieتوزيع دیليس تونس",
+      "vendor_tax_id": "1512904/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Boissons lactées (palette)",
+          "quantity": 4.0,
+          "unit_price": 310.0,
+          "line_total": 1240.0
+        },
+        {
+          "description": "Jus naturels assortis",
+          "quantity": 6.0,
+          "unit_price": 185.0,
+          "line_total": 1110.0
+        }
+      ],
+      "subtotal_ht": 2350.0,
+      "tax_tva": 446.5,
+      "total_ttc": 2806.5
+    }
+  },
+  {
+    "doc_id": "invoice_19",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9607,
+    "latency_ms": 12533.31,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (190) * unit_price (49.530) != line_total (876.270); diff=8534.430",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (2441.260) != subtotal_ht (950.000); diff=1491.260",
+      "[INVALID_TAX_ID] vendor_tax_id '1458920/X/Z/M/000' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "2026-0915-FA",
+      "issue_date": "2026-09-15",
+      "vendor_name": "شركة الأمل نهج القيروان، 3000 صفاقس",
+      "vendor_tax_id": "1458920/X/Z/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "مستلزمات كهربائية صناعية",
+          "quantity": 190.0,
+          "unit_price": 49.53,
+          "line_total": 876.27
+        },
+        {
+          "description": "كابلات نحاسية معزولة (لفة)",
+          "quantity": 3.0,
+          "unit_price": 521.67,
+          "line_total": 1564.99
+        }
+      ],
+      "subtotal_ht": 950.0,
+      "tax_tva": 825.0,
+      "total_ttc": 1775.0
+    }
+  },
+  {
+    "doc_id": "invoice_20",
+    "split": "clean",
+    "pipeline": "ocr_llm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9513,
+    "latency_ms": 13407.8,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (900.000) != subtotal_ht (905.000); diff=5.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-1002",
+      "issue_date": "2026-10-02",
+      "vendor_name": "Les Jasmins / عمارة الياسمين",
+      "vendor_tax_id": "1663410/Y/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Extincteur CO2 5kg / مطفأة حريق 5 كغ",
+          "quantity": 4.0,
+          "unit_price": 165.0,
+          "line_total": 660.0
+        },
+        {
+          "description": "Maintenane annuelle alarm / صيانة سنوية لجهاز الإنذار",
+          "quantity": 1.0,
+          "unit_price": 240.0,
+          "line_total": 240.0
+        }
+      ],
+      "subtotal_ht": 905.0,
+      "tax_tva": 171.95,
+      "total_ttc": 1076.95
+    }
+  },
+  {
+    "doc_id": "invoice_01",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9638,
+    "latency_ms": 14249.31,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 1 quantity (1) * unit_price (420.000) != line_total (840.000); diff=420.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0101",
+      "issue_date": "2026-01-14",
+      "vendor_name": "Société Carthage Solutions / شركة قرطاج للحلول",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Développement module facturation / تطوير وحدة الفوترة",
+          "quantity": 1.0,
+          "unit_price": 1850.0,
+          "line_total": 1850.0
+        },
+        {
+          "description": "Formation utilisateurs / تكوين المستخدمين",
+          "quantity": 1.0,
+          "unit_price": 420.0,
+          "line_total": 840.0
+        },
+        {
+          "description": "Support annul / دعم فني سنوي",
+          "quantity": 1.0,
+          "unit_price": 650.0,
+          "line_total": 650.0
+        }
+      ],
+      "subtotal_ht": 3340.0,
+      "tax_tva": 634.6,
+      "total_ttc": 3974.6
+    }
+  },
+  {
+    "doc_id": "invoice_02",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9538,
+    "latency_ms": 13401.72,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (1110) * unit_price (92.500) != line_total (111000.000); diff=8325.000",
+      "[LINE_ITEM_MATH_MISMATCH] Line 1 quantity (285) * unit_price (14.250) != line_total (36412.500); diff=32351.250",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (147412.500) != subtotal_ht (1395.000); diff=146017.500",
+      "[INVALID_TAX_ID] vendor_tax_id '9451/R/A/M/001' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0102",
+      "issue_date": "2026-01-22",
+      "vendor_name": "Huilerie Sfaxine / معصرة البركة بصفاقس",
+      "vendor_tax_id": "9451/R/A/M/001",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Huile d'olive vierge extra 5/ زيت زيتون بكر ممتاز 5 لتر",
+          "quantity": 1110.0,
+          "unit_price": 92.5,
+          "line_total": 111000.0
+        },
+        {
+          "description": "Olives de table conditionnées/ زيتون مائدة معلب",
+          "quantity": 285.0,
+          "unit_price": 14.25,
+          "line_total": 36412.5
+        }
+      ],
+      "subtotal_ht": 1395.0,
+      "tax_tva": 97.65,
+      "total_ttc": 1492.65
+    }
+  },
+  {
+    "doc_id": "invoice_03",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9684,
+    "latency_ms": 14120.23,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (18750) * unit_price (4.062) != line_total (750.000); diff=75421.875",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (3775.000) != subtotal_ht (308.750); diff=3466.250",
+      "[INVALID_TAX_ID] vendor_tax_id '1156789/A/M/000' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0205",
+      "issue_date": "2026-02-03",
+      "vendor_name": "مقاولات بن صالح للأشغال",
+      "vendor_tax_id": "1156789/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "إسمنت بورتلاند 50 کغ",
+          "quantity": 18750.0,
+          "unit_price": 4.0625,
+          "line_total": 750.0
+        },
+        {
+          "description": "حديد تسليح 12 مم",
+          "quantity": 25.0,
+          "unit_price": 56.0,
+          "line_total": 1400.0
+        },
+        {
+          "description": "نقل إلى الحضيرة",
+          "quantity": 1.0,
+          "unit_price": 1625.0,
+          "line_total": 1625.0
+        }
+      ],
+      "subtotal_ht": 308.75,
+      "tax_tva": 1933.75,
+      "total_ttc": 2242.5
+    }
+  },
+  {
+    "doc_id": "invoice_04",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9561,
+    "latency_ms": 13397.52,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[INVALID_TAX_ID] vendor_tax_id '1942:المعرف الجبائي/M//P/0' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0218",
+      "issue_date": "2026-02-11",
+      "vendor_name": "Cabinet Médical Avicenne / مصحة ابن سينا",
+      "vendor_tax_id": "1942:المعرف الجبائي/M//P/0",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Équipement diagnostic portable / جهاز تشخیص محمول",
+          "quantity": 2.0,
+          "unit_price": 780.0,
+          "line_total": 1560.0
+        },
+        {
+          "description": "Consommabl stéril (lot) مستلزمات طبية معقمة",
+          "quantity": 5.0,
+          "unit_price": 64.5,
+          "line_total": 322.5
+        }
+      ],
+      "subtotal_ht": 1882.5,
+      "tax_tva": 131.775,
+      "total_ttc": 2014.275
+    }
+  },
+  {
+    "doc_id": "invoice_05",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9597,
+    "latency_ms": 14412.72,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (1.35) * unit_price (48.000) != line_total (675.000); diff=610.200",
+      "[LINE_ITEM_MATH_MISMATCH] Line 1 quantity (500) * unit_price (48.000) != line_total (2400.000); diff=21600.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (4625.000) != subtotal_ht (219.450); diff=4405.550"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0304",
+      "issue_date": "2026-03-04",
+      "vendor_name": "DTAI ATU/ بيانات الفاتورة",
+      "vendor_tax_id": "1620481/R/A/M/002",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Boïtes carton personnalisées / علب كرتونية مطبوعة",
+          "quantity": 1.35,
+          "unit_price": 48.0,
+          "line_total": 675.0
+        },
+        {
+          "description": "Boïtes carton personnalisées / علب كرتونية مطبوعة",
+          "quantity": 500.0,
+          "unit_price": 48.0,
+          "line_total": 2400.0
+        },
+        {
+          "description": "Boïtes carton personnalisées / علب كرتونية مطبوعة",
+          "quantity": 10.0,
+          "unit_price": 155.0,
+          "line_total": 1550.0
+        }
+      ],
+      "subtotal_ht": 219.45,
+      "tax_tva": 1374.45,
+      "total_ttc": 1593.9
+    }
+  },
+  {
+    "doc_id": "invoice_06",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9561,
+    "latency_ms": 13474.5,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 1 quantity (2150) * unit_price (380.000) != line_total (380.000); diff=816620.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (3140.000) != subtotal_ht (5290.000); diff=2150.000",
+      "[INVALID_TAX_ID] vendor_tax_id '173489/R/A/M/000' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0319",
+      "issue_date": "2026-03-19",
+      "vendor_name": "Maghre Sامar Eergy / الطاقة الشمسية المغاربية",
+      "vendor_tax_id": "173489/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Panneau photovoltaïque 550W / طلوح شمسي 550 و",
+          "quantity": 6.0,
+          "unit_price": 460.0,
+          "line_total": 2760.0
+        },
+        {
+          "description": "Ondulur hرri / محول طاقة هجين",
+          "quantity": 2150.0,
+          "unit_price": 380.0,
+          "line_total": 380.0
+        }
+      ],
+      "subtotal_ht": 5290.0,
+      "tax_tva": 687.7,
+      "total_ttc": 5977.7
+    }
+  },
+  {
+    "doc_id": "invoice_07",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9438,
+    "latency_ms": 13484.25,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 1 quantity (245) * unit_price (980.000) != line_total (238200.000); diff=1900.000",
+      "[LINE_ITEM_MATH_MISMATCH] Line 2 quantity (52.5) * unit_price (525.000) != line_total (273375.000); diff=245812.500",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (513435.000) != subtotal_ht (3575.000); diff=509860.000",
+      "[INVALID_TAX_ID] vendor_tax_id '4891/C/A/M/:(trie Fialالمعرف الجبائي' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": false,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "2026-0401-FA",
+      "issue_date": "2026-04-01",
+      "vendor_name": "شركة النور للتجهيزات المكتبية",
+      "vendor_tax_id": "4891/C/A/M/:(trie Fialالمعرف الجبائي",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "مكتب إداري خشب زان",
+          "quantity": 3.0,
+          "unit_price": 620.0,
+          "line_total": 1860.0
+        },
+        {
+          "description": "كرسي دوار مريح",
+          "quantity": 245.0,
+          "unit_price": 980.0,
+          "line_total": 238200.0
+        },
+        {
+          "description": "ورق طباعة صندوق",
+          "quantity": 52.5,
+          "unit_price": 525.0,
+          "line_total": 273375.0
+        }
+      ],
+      "subtotal_ht": 3575.0,
+      "tax_tva": 639.35,
+      "total_ttc": 4214.35
+    }
+  },
+  {
+    "doc_id": "invoice_08",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9633,
+    "latency_ms": 11701.54,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (167.700) + tax_tva (1457.700) != total_ttc (1677.000); diff=51.600",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (2370.000) != subtotal_ht (167.700); diff=2202.300"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": false,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.1667,
+    "extracted_data": {
+      "invoice_number": "2026-0412-FA",
+      "issue_date": "2026-04-01",
+      "vendor_name": "مؤسسة الجنوب للنقل واللوجستيك",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "نقل بضائع صفاقس - تونس",
+          "quantity": 2.0,
+          "unit_price": 540.0,
+          "line_total": 1080.0
+        },
+        {
+          "description": "تخزين ومناولة بالمستودع",
+          "quantity": 1.0,
+          "unit_price": 1290.0,
+          "line_total": 1290.0
+        }
+      ],
+      "subtotal_ht": 167.7,
+      "tax_tva": 1457.7,
+      "total_ttc": 1677.0
+    }
+  },
+  {
+    "doc_id": "invoice_09",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9591,
+    "latency_ms": 11565.23,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (2685.000) != subtotal_ht (510.150); diff=2174.850",
+      "[INVALID_TAX_ID] vendor_tax_id '7845/F/D/M/00' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "2026-0428-FA",
+      "issue_date": "2026-04-28",
+      "vendor_name": "شركة المتوسط للنسيج والخياطة",
+      "vendor_tax_id": "7845/F/D/M/00",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "أقمصة قطنية رجالية",
+          "quantity": 50.0,
+          "unit_price": 28.5,
+          "line_total": 1425.0
+        },
+        {
+          "description": "سراويل عمل مهنية",
+          "quantity": 30.0,
+          "unit_price": 42.0,
+          "line_total": 1260.0
+        }
+      ],
+      "subtotal_ht": 510.15,
+      "tax_tva": 319.515,
+      "total_ttc": 829.665
+    }
+  },
+  {
+    "doc_id": "invoice_10",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9517,
+    "latency_ms": 11744.69,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 1 quantity (20) * unit_price (125.000) != line_total (1120.000); diff=1380.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1990.000) != subtotal_ht (784.000); diff=1206.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": false,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.1667,
+    "extracted_data": {
+      "invoice_number": "2026-0507-FA",
+      "issue_date": "2026-05-20",
+      "vendor_name": "مخبز وحلويات الياسمين",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "حلويات تقليدية تونسية",
+          "quantity": 15.0,
+          "unit_price": 58.0,
+          "line_total": 870.0
+        },
+        {
+          "description": "فطائر وخبز خاص للمناسبات",
+          "quantity": 20.0,
+          "unit_price": 125.0,
+          "line_total": 1120.0
+        }
+      ],
+      "subtotal_ht": 784.0,
+      "tax_tva": 198.4,
+      "total_ttc": 982.4
+    }
+  },
+  {
+    "doc_id": "invoice_11",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9503,
+    "latency_ms": 13622.22,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (6810.000) != subtotal_ht (680.200); diff=6129.800",
+      "[INVALID_TAX_ID] vendor_tax_id '441/A/0tralالمعرف الجبائي' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "2026-0519-FA",
+      "issue_date": "2026-05-19",
+      "vendor_name": "تونس للبرمجيات والشبكات",
+      "vendor_tax_id": "441/A/0tralالمعرف الجبائي",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "تركيب شبكة ألياف بصرية",
+          "quantity": 1.0,
+          "unit_price": 1450.0,
+          "line_total": 1450.0
+        },
+        {
+          "description": "موزع شبكة Ci 24 منفذ",
+          "quantity": 2.0,
+          "unit_price": 890.0,
+          "line_total": 1780.0
+        },
+        {
+          "description": "عقد صيانة ربع سنوي",
+          "quantity": 1.0,
+          "unit_price": 3580.0,
+          "line_total": 3580.0
+        }
+      ],
+      "subtotal_ht": 680.2,
+      "tax_tva": 4260.2,
+      "total_ttc": 4940.4
+    }
+  },
+  {
+    "doc_id": "invoice_12",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9422,
+    "latency_ms": 12035.93,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (165) * unit_price (1320.000) != line_total (218400.000); diff=600.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (247440.000) != subtotal_ht (1980.000); diff=245460.000",
+      "[INVALID_TAX_ID] vendor_tax_id 'الحريف' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": false,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "2026-0603-FA",
+      "issue_date": "2026-06-20",
+      "vendor_name": "التعاونية الفلاحية الخير",
+      "vendor_tax_id": "الحريف",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "بذور قمح صلب ممتازة قنطار",
+          "quantity": 165.0,
+          "unit_price": 1320.0,
+          "line_total": 218400.0
+        },
+        {
+          "description": "أسمدة عضوية طبيعيةيس",
+          "quantity": 44.0,
+          "unit_price": 660.0,
+          "line_total": 29040.0
+        }
+      ],
+      "subtotal_ht": 1980.0,
+      "tax_tva": 138.6,
+      "total_ttc": 2118.6
+    }
+  },
+  {
+    "doc_id": "invoice_13",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9445,
+    "latency_ms": 12041.27,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (3160.400) + tax_tva (600.400) != total_ttc (3760.400); diff=0.400",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (3160.000) != subtotal_ht (3160.400); diff=0.400",
+      "[INVALID_TAX_ID] vendor_tax_id '198342/R/A/M/000' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0614",
+      "issue_date": "2026-06-14",
+      "vendor_name": "Tunisie lectronique/ تونس للإلکترونيات",
+      "vendor_tax_id": "198342/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "جهاز عرض رقمي",
+          "quantity": 2.0,
+          "unit_price": 1320.0,
+          "line_total": 2640.0
+        },
+        {
+          "description": "شاشة عرض جدارية",
+          "quantity": 2.0,
+          "unit_price": 260.0,
+          "line_total": 520.0
+        }
+      ],
+      "subtotal_ht": 3160.4,
+      "tax_tva": 600.4,
+      "total_ttc": 3760.4
+    }
+  },
+  {
+    "doc_id": "invoice_14",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9481,
+    "latency_ms": 13920.56,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[INVALID_TAX_ID] vendor_tax_id '1128/A/C/000' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0701",
+      "issue_date": "2026-07-01",
+      "vendor_name": "شركة كراء السيارات تونس",
+      "vendor_tax_id": "1128/A/C/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "تغيير الزيت والمصافي",
+          "quantity": 4.0,
+          "unit_price": 145.0,
+          "line_total": 580.0
+        },
+        {
+          "description": "ملصفائح فر",
+          "quantity": 2.0,
+          "unit_price": 118.5,
+          "line_total": 237.0
+        },
+        {
+          "description": "يد عاملة ميكانيكية",
+          "quantity": 3.0,
+          "unit_price": 65.0,
+          "line_total": 195.0
+        }
+      ],
+      "subtotal_ht": 1012.0,
+      "tax_tva": 192.28,
+      "total_ttc": 1204.28
+    }
+  },
+  {
+    "doc_id": "invoice_15",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9462,
+    "latency_ms": 12827.36,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (2400) * unit_price (2400.000) != line_total (2400.000); diff=5757600.000",
+      "[LINE_ITEM_MATH_MISMATCH] Line 1 quantity (650) * unit_price (650.000) != line_total (650.000); diff=421850.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEM_MATH_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0720",
+      "issue_date": "2026-07-20",
+      "vendor_name": "Cabinet Conعل Zitouna/ مكتب استشارات الزيتونة",
+      "vendor_tax_id": "1674520/P/A/E/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Audit fiscal annul / تدقيق جبائي سنوي",
+          "quantity": 2400.0,
+          "unit_price": 2400.0,
+          "line_total": 2400.0
+        },
+        {
+          "description": "Rédaction rapport bilingue / إعداد تقرير ثنائي اللغة",
+          "quantity": 650.0,
+          "unit_price": 650.0,
+          "line_total": 650.0
+        }
+      ],
+      "subtotal_ht": 3050.0,
+      "tax_tva": 396.5,
+      "total_ttc": 3446.5
+    }
+  },
+  {
+    "doc_id": "invoice_16",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9412,
+    "latency_ms": 13326.03,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (1) * unit_price (3580.000) != line_total (3600.000); diff=20.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (7540.000) != subtotal_ht (748.600); diff=6791.400",
+      "[INVALID_TAX_ID] vendor_tax_id '149821/R/A/M/000' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0808",
+      "issue_date": "2026-08-08",
+      "vendor_name": "Sousse Froid & Climatisation / سوسة للتبريد والتكييف",
+      "vendor_tax_id": "149821/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Climatiseur Split 18000 BTU / مكيف هواء 18000 وحدة",
+          "quantity": 1.0,
+          "unit_price": 3580.0,
+          "line_total": 3600.0
+        },
+        {
+          "description": "Installation & mise en service / تشغیلg تركيب",
+          "quantity": 2.0,
+          "unit_price": 1970.0,
+          "line_total": 3940.0
+        }
+      ],
+      "subtotal_ht": 748.6,
+      "tax_tva": 4688.6,
+      "total_ttc": 5437.2
+    }
+  },
+  {
+    "doc_id": "invoice_17",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9409,
+    "latency_ms": 13224.44,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0825",
+      "issue_date": "2026-08-25",
+      "vendor_name": "Institut Supérieur de Gestion",
+      "vendor_tax_id": "0782341/T/B/C/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Ouvrages universitaires économe / كتب جامعية في الاقتصاد",
+          "quantity": 18.0,
+          "unit_price": 36.5,
+          "line_total": 657.0
+        },
+        {
+          "description": "Dictionnaires bilingues Arabe-Frangais / قواميس عربي فرنسي",
+          "quantity": 10.0,
+          "unit_price": 48.0,
+          "line_total": 480.0
+        }
+      ],
+      "subtotal_ht": 1137.0,
+      "tax_tva": 79.59,
+      "total_ttc": 1216.59
+    }
+  },
+  {
+    "doc_id": "invoice_18",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.96,
+    "latency_ms": 12957.41,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (2350.000) + tax_tva (446.500) != total_ttc (2806.500); diff=10.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0903",
+      "issue_date": "2026-09-03",
+      "vendor_name": "Délice Distribution Tunisie/ توزيع دیليس تونس",
+      "vendor_tax_id": "1512904/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Boissons lactées (palette)",
+          "quantity": 4.0,
+          "unit_price": 310.0,
+          "line_total": 1240.0
+        },
+        {
+          "description": "Jus nature asortis (6)",
+          "quantity": 6.0,
+          "unit_price": 185.0,
+          "line_total": 1110.0
+        }
+      ],
+      "subtotal_ht": 2350.0,
+      "tax_tva": 446.5,
+      "total_ttc": 2806.5
+    }
+  },
+  {
+    "doc_id": "invoice_19",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9599,
+    "latency_ms": 12004.1,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1775.000) != subtotal_ht (337.250); diff=1437.750",
+      "[INVALID_TAX_ID] vendor_tax_id '145890/X/Z/M/00' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "2026-0915-FA",
+      "issue_date": "2026-09-15",
+      "vendor_name": "شركة الأمل للتجارة العامة",
+      "vendor_tax_id": "145890/X/Z/M/00",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "مستلزمات كهربائية صناعية",
+          "quantity": 5.0,
+          "unit_price": 190.0,
+          "line_total": 950.0
+        },
+        {
+          "description": "كابلات نحاسية معزولة (لفة)",
+          "quantity": 3.0,
+          "unit_price": 275.0,
+          "line_total": 825.0
+        }
+      ],
+      "subtotal_ht": 337.25,
+      "tax_tva": 2112.25,
+      "total_ttc": 2449.5
+    }
+  },
+  {
+    "doc_id": "invoice_20",
+    "split": "degraded",
+    "pipeline": "ocr_llm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.9447,
+    "latency_ms": 12551.31,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (4280.000) != subtotal_ht (171.950); diff=4108.050",
+      "[INVALID_TAX_ID] vendor_tax_id '16341/R/A/M/00' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-1002",
+      "issue_date": "2026-10-02",
+      "vendor_name": "Tunisie Sécurité Incendie/ تونس للسلامة من الحرائق",
+      "vendor_tax_id": "16341/R/A/M/00",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Extincteur C02 5kg / مطفأة حريق 5 كغ",
+          "quantity": 1.0,
+          "unit_price": 660.0,
+          "line_total": 660.0
+        },
+        {
+          "description": "Maintenane annuelle alarm / سنوية لجهاز الإنذار",
+          "quantity": 4.0,
+          "unit_price": 905.0,
+          "line_total": 3620.0
+        }
+      ],
+      "subtotal_ht": 171.95,
+      "tax_tva": 1076.95,
+      "total_ttc": 1248.9
+    }
+  },
+  {
+    "doc_id": "invoice_01",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 42489.04,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (1850.000) + tax_tva (634.600) != total_ttc (3974.600); diff=1490.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (2690.000) != subtotal_ht (1850.000); diff=840.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "FACT-2026-0101",
+      "issue_date": "2026-01-14",
+      "vendor_name": "الحريف - بنك تونس - الوكالة المركزية",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "تطوير وحدة الفوترة / Formation utilisateurs",
+          "quantity": 1.0,
+          "unit_price": 1850.0,
+          "line_total": 1850.0
+        },
+        {
+          "description": "تكوين المستخدمين / Support annuel",
+          "quantity": 2.0,
+          "unit_price": 420.0,
+          "line_total": 840.0
+        }
+      ],
+      "subtotal_ht": 1850.0,
+      "tax_tva": 634.6,
+      "total_ttc": 3974.6
+    }
+  },
+  {
+    "doc_id": "invoice_02",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 27414.4,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (111.000) + tax_tva (97.650) != total_ttc (1492.650); diff=1284.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1395.000) != subtotal_ht (111.000); diff=1284.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0102",
+      "issue_date": "2026-01-22",
+      "vendor_name": "معصرة البركة بصفاقس",
+      "vendor_tax_id": "0945123K/A/M/001",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "زيت زيتون بكر ممتاز 5 لتر / Huile d'olive vierge extra 5L",
+          "quantity": 12.0,
+          "unit_price": 92.5,
+          "line_total": 1110.0
+        },
+        {
+          "description": "زيتون مائدة معلب / Olives de table conditionnées",
+          "quantity": 20.0,
+          "unit_price": 14.25,
+          "line_total": 285.0
+        }
+      ],
+      "subtotal_ht": 111.0,
+      "tax_tva": 97.65,
+      "total_ttc": 1492.65
+    }
+  },
+  {
+    "doc_id": "invoice_03",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 32439.65,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0205",
+      "issue_date": "2026-02-03",
+      "vendor_name": "Entreprise Ben Salah Travaux",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Ciment Portland CEM II 50kg / إسمنت بورتلاند 50 كغ",
+          "quantity": 40.0,
+          "unit_price": 18.75,
+          "line_total": 750.0
+        },
+        {
+          "description": "Acier torsadé 12mm (barre) / حديد تسليج 12 مم",
+          "quantity": 25.0,
+          "unit_price": 29.4,
+          "line_total": 735.0
+        },
+        {
+          "description": "Transport chantier / نقل إلى الحضيرة",
+          "quantity": 1.0,
+          "unit_price": 140.0,
+          "line_total": 140.0
+        }
+      ],
+      "subtotal_ht": 1625.0,
+      "tax_tva": 308.75,
+      "total_ttc": 1933.75
+    }
+  },
+  {
+    "doc_id": "invoice_04",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26564.39,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (1560.000) + tax_tva (131.775) != total_ttc (2014.275); diff=322.500",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1882.500) != subtotal_ht (1560.000); diff=322.500"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0218",
+      "issue_date": "2026-02-11",
+      "vendor_name": "Clinique El Amen مصحة الأمان",
+      "vendor_tax_id": "1390452/M/B/P/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Équipement diagnostic portable / جهاز تشخيص محمول",
+          "quantity": 2.0,
+          "unit_price": 780.0,
+          "line_total": 1560.0
+        },
+        {
+          "description": "Consommables stériles (lot) / مستلزمات طبية معقمة",
+          "quantity": 5.0,
+          "unit_price": 64.5,
+          "line_total": 322.5
+        }
+      ],
+      "subtotal_ht": 1560.0,
+      "tax_tva": 131.775,
+      "total_ttc": 2014.275
+    }
+  },
+  {
+    "doc_id": "invoice_05",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 27631.41,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (500) * unit_price (1350.000) != line_total (675.000); diff=674325.000",
+      "[LINE_ITEM_MATH_MISMATCH] Line 1 quantity (10) * unit_price (48000.000) != line_total (480.000); diff=479520.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1155.000) != subtotal_ht (155.000); diff=1000.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0304",
+      "issue_date": "2026-03-04",
+      "vendor_name": "Tunis Print & Packaging / مطبعة تونس والتغليف",
+      "vendor_tax_id": "1620481/B/A/M/002",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Boîtes carton personnalisées / علب كرتونية مطبوعة",
+          "quantity": 500.0,
+          "unit_price": 1350.0,
+          "line_total": 675.0
+        },
+        {
+          "description": "Étiquettes adhésives rouleau / ملصقات لاصقة",
+          "quantity": 10.0,
+          "unit_price": 48000.0,
+          "line_total": 480.0
+        }
+      ],
+      "subtotal_ht": 155.0,
+      "tax_tva": 219.45,
+      "total_ttc": 374.45
+    }
+  },
+  {
+    "doc_id": "invoice_06",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 32822.99,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0319",
+      "issue_date": "2026-03-19",
+      "vendor_name": "Maghreb Solar Energy / الطاقة الشمسية المغاربية",
+      "vendor_tax_id": "1734890P/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Panneau photovoltaïque 550W / لوح شمسي 550 واط",
+          "quantity": 6.0,
+          "unit_price": 460.0,
+          "line_total": 2760.0
+        },
+        {
+          "description": "Onduleur hybride 5kVA / محول طاقة هجين",
+          "quantity": 1.0,
+          "unit_price": 2150.0,
+          "line_total": 2150.0
+        },
+        {
+          "description": "Câblage & pose / أسلاك وتركيب",
+          "quantity": 1.0,
+          "unit_price": 380.0,
+          "line_total": 380.0
+        }
+      ],
+      "subtotal_ht": 5290.0,
+      "tax_tva": 687.7,
+      "total_ttc": 5977.7
+    }
+  },
+  {
+    "doc_id": "invoice_07",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 30075.73,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (365.000) + tax_tva (639.350) != total_ttc (404.350); diff=600.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (3365.000) != subtotal_ht (365.000); diff=3000.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "2026-0401",
+      "issue_date": "2026-04-02",
+      "vendor_name": "مكتب الدراسات أفق",
+      "vendor_tax_id": "1548291/C/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "مكتب إداري خشب زان",
+          "quantity": 3.0,
+          "unit_price": 620.0,
+          "line_total": 1860.0
+        },
+        {
+          "description": "كرسي دوار مريح",
+          "quantity": 4.0,
+          "unit_price": 245.0,
+          "line_total": 980.0
+        },
+        {
+          "description": "ورق طباعة A4 (صندوق)",
+          "quantity": 10.0,
+          "unit_price": 52.5,
+          "line_total": 525.0
+        }
+      ],
+      "subtotal_ht": 365.0,
+      "tax_tva": 639.35,
+      "total_ttc": 404.35
+    }
+  },
+  {
+    "doc_id": "invoice_08",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 25972.39,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (1080.000) + tax_tva (167.700) != total_ttc (1557.700); diff=310.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1290.000) != subtotal_ht (1080.000); diff=210.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "2026-0412-FA",
+      "issue_date": "2026-04-12",
+      "vendor_name": "الشركة التونسية للكيمياء Compagnie Chimique Tunisienne",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "نقل بضائع صفاقس - تونس",
+          "quantity": 2.0,
+          "unit_price": 540.0,
+          "line_total": 1080.0
+        },
+        {
+          "description": "تخزين ومناولة بالمستودع",
+          "quantity": 1.0,
+          "unit_price": 210.0,
+          "line_total": 210.0
+        }
+      ],
+      "subtotal_ht": 1080.0,
+      "tax_tva": 167.7,
+      "total_ttc": 1557.7
+    }
+  },
+  {
+    "doc_id": "invoice_09",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 25472.52,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (195.150) + tax_tva (510.150) != total_ttc (2685.000); diff=1979.700",
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (50) * unit_price (42.000) != line_total (195.150); diff=1904.850",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1455.150) != subtotal_ht (195.150); diff=1260.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "2026-0428-FA",
+      "issue_date": "2026-04-28",
+      "vendor_name": "محلات المدينة للمالبس",
+      "vendor_tax_id": "1267845/F/D/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "أقمشة قطنية رجالية",
+          "quantity": 50.0,
+          "unit_price": 42.0,
+          "line_total": 195.15
+        },
+        {
+          "description": "سراويل عمل مهنية",
+          "quantity": 30.0,
+          "unit_price": 42.0,
+          "line_total": 1260.0
+        }
+      ],
+      "subtotal_ht": 195.15,
+      "tax_tva": 510.15,
+      "total_ttc": 2685.0
+    }
+  },
+  {
+    "doc_id": "invoice_10",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 25956.67,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (870.000) + tax_tva (78.400) != total_ttc (198.400); diff=750.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1120.000) != subtotal_ht (870.000); diff=250.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "2026-0507-FA",
+      "issue_date": "2026-05-07",
+      "vendor_name": "مخبز وحلويات الياسمين",
+      "vendor_tax_id": "1823409/G/P/C/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "حلويات تقليدية تونسية (كع)",
+          "quantity": 15.0,
+          "unit_price": 58.0,
+          "line_total": 870.0
+        },
+        {
+          "description": "فطائر وخبز خاص للمناسبات",
+          "quantity": 20.0,
+          "unit_price": 12.5,
+          "line_total": 250.0
+        }
+      ],
+      "subtotal_ht": 870.0,
+      "tax_tva": 78.4,
+      "total_ttc": 198.4
+    }
+  },
+  {
+    "doc_id": "invoice_11",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 30418.92,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (2580.000) != subtotal_ht (3580.000); diff=1000.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "2026-0519-FA",
+      "issue_date": "2026-05-19",
+      "vendor_name": "الحريف تأمينات الوفاق",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "تركيب شبكة ألياف بصرية",
+          "quantity": 1.0,
+          "unit_price": 450.0,
+          "line_total": 450.0
+        },
+        {
+          "description": "موزع شبكة Cisco منفذ 24",
+          "quantity": 2.0,
+          "unit_price": 890.0,
+          "line_total": 1780.0
+        },
+        {
+          "description": "عقد صيانة ربع سنوي",
+          "quantity": 1.0,
+          "unit_price": 350.0,
+          "line_total": 350.0
+        }
+      ],
+      "subtotal_ht": 3580.0,
+      "tax_tva": 680.2,
+      "total_ttc": 4260.2
+    }
+  },
+  {
+    "doc_id": "invoice_12",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 25726.93,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (118.600) + tax_tva (138.600) != total_ttc (2118.600); diff=1861.400",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1980.000) != subtotal_ht (118.600); diff=1861.400"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "2026-0603-FA",
+      "issue_date": "2026-06-03",
+      "vendor_name": "التعاونية الفلاحية الخير",
+      "vendor_tax_id": "1098765/J/N/P/001",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "بذور قمح صلب ممتازة (قنطار)",
+          "quantity": 8.0,
+          "unit_price": 165.0,
+          "line_total": 1320.0
+        },
+        {
+          "description": "أسمدة عضوية طبيعية (كيس)",
+          "quantity": 15.0,
+          "unit_price": 44.0,
+          "line_total": 660.0
+        }
+      ],
+      "subtotal_ht": 118.6,
+      "tax_tva": 138.6,
+      "total_ttc": 2118.6
+    }
+  },
+  {
+    "doc_id": "invoice_13",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26750.86,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0614",
+      "issue_date": "2026-06-14",
+      "vendor_name": "الحريف المعهد النموذجي بصفاقس",
+      "vendor_tax_id": "1598342/L/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Vidéoprojecteur HD / جهاز عرض رقمي",
+          "quantity": 2.0,
+          "unit_price": 1320.0,
+          "line_total": 2640.0
+        },
+        {
+          "description": "Écran de projection mural / شاشة عرض جدارية",
+          "quantity": 2.0,
+          "unit_price": 260.0,
+          "line_total": 520.0
+        }
+      ],
+      "subtotal_ht": 3160.0,
+      "tax_tva": 600.4,
+      "total_ttc": 3760.4
+    }
+  },
+  {
+    "doc_id": "invoice_14",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 31678.01,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[INVALID_TAX_ID] vendor_tax_id '131298/N/A/C/000' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0701",
+      "issue_date": "2026-07-01",
+      "vendor_name": "Société Rent Car Tunisie",
+      "vendor_tax_id": "131298/N/A/C/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Vidange complète & filtres / تغيير الزيت والمصافي",
+          "quantity": 4.0,
+          "unit_price": 145.0,
+          "line_total": 580.0
+        },
+        {
+          "description": "Jeu de plaquettes frein / صفائح فرامل",
+          "quantity": 2.0,
+          "unit_price": 118.5,
+          "line_total": 237.0
+        },
+        {
+          "description": "Main d'œuvre mécanique / يد عاملة ميكانيكية",
+          "quantity": 3.0,
+          "unit_price": 65.0,
+          "line_total": 195.0
+        }
+      ],
+      "subtotal_ht": 1012.0,
+      "tax_tva": 192.28,
+      "total_ttc": 1204.28
+    }
+  },
+  {
+    "doc_id": "invoice_15",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26121.68,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0720",
+      "issue_date": "2026-07-20",
+      "vendor_name": "Groupe Industrial Atlas",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Audit fiscal annuel / تدقيق جبائي سنوي",
+          "quantity": 1.0,
+          "unit_price": 2400.0,
+          "line_total": 2400.0
+        },
+        {
+          "description": "Rédaction rapport bilingue / إعداد تقرير ثنائي اللغة",
+          "quantity": 1.0,
+          "unit_price": 650.0,
+          "line_total": 650.0
+        }
+      ],
+      "subtotal_ht": 3050.0,
+      "tax_tva": 396.5,
+      "total_ttc": 3446.5
+    }
+  },
+  {
+    "doc_id": "invoice_16",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 27201.45,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[INVALID_TAX_ID] vendor_tax_id '149821/Q/A/M/000' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0808",
+      "issue_date": "2026-08-08",
+      "vendor_name": "مطعم الميناء",
+      "vendor_tax_id": "149821/Q/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Climatiseur Split 18000 BTU / مكيف هواء 18000 وحدة",
+          "quantity": 2.0,
+          "unit_price": 1790.0,
+          "line_total": 3580.0
+        },
+        {
+          "description": "Installation & mise en service / تركيب وتشغيل",
+          "quantity": 2.0,
+          "unit_price": 180.0,
+          "line_total": 360.0
+        }
+      ],
+      "subtotal_ht": 3940.0,
+      "tax_tva": 748.6,
+      "total_ttc": 4688.6
+    }
+  },
+  {
+    "doc_id": "invoice_17",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26427.18,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1137.000) != subtotal_ht (137.000); diff=1000.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0825",
+      "issue_date": "2026-08-25",
+      "vendor_name": "المعهد العالي للتصرف",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "كتب جامعية في الاقتصاد / Ouvrages universitaires économie",
+          "quantity": 18.0,
+          "unit_price": 36.5,
+          "line_total": 657.0
+        },
+        {
+          "description": "قواميس عربي فرنسي / Dictionnaires bilingues Arabe-Français",
+          "quantity": 10.0,
+          "unit_price": 48.0,
+          "line_total": 480.0
+        }
+      ],
+      "subtotal_ht": 137.0,
+      "tax_tva": 79.59,
+      "total_ttc": 216.59
+    }
+  },
+  {
+    "doc_id": "invoice_18",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26283.18,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (2350.000) + tax_tva (446.500) != total_ttc (2806.500); diff=10.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0903",
+      "issue_date": "2026-09-03",
+      "vendor_name": "Supermarché El Medina",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "مشروبات حليب / Boissons lactées (palette)",
+          "quantity": 4.0,
+          "unit_price": 310.0,
+          "line_total": 1240.0
+        },
+        {
+          "description": "عصائر طبيعية متنوعة / Jus naturels assortis",
+          "quantity": 6.0,
+          "unit_price": 185.0,
+          "line_total": 1110.0
+        }
+      ],
+      "subtotal_ht": 2350.0,
+      "tax_tva": 446.5,
+      "total_ttc": 2806.5
+    }
+  },
+  {
+    "doc_id": "invoice_19",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 25698.31,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1775.000) != subtotal_ht (950.000); diff=825.000",
+      "[INVALID_TAX_ID] vendor_tax_id '3000 صفاقس' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "2026-0915-FA",
+      "issue_date": "2026-09-15",
+      "vendor_name": "شركة الأمل للتجارة العامة",
+      "vendor_tax_id": "3000 صفاقس",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "مستلزمات كهربائية صناعية",
+          "quantity": 5.0,
+          "unit_price": 190.0,
+          "line_total": 950.0
+        },
+        {
+          "description": "كابلات نحاسية معزولة (لفة)",
+          "quantity": 3.0,
+          "unit_price": 275.0,
+          "line_total": 825.0
+        }
+      ],
+      "subtotal_ht": 950.0,
+      "tax_tva": 825.0,
+      "total_ttc": 1775.0
+    }
+  },
+  {
+    "doc_id": "invoice_20",
+    "split": "clean",
+    "pipeline": "vlm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 27122.68,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (900.000) != subtotal_ht (905.000); diff=5.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0401",
+      "issue_date": "2026-10-02",
+      "vendor_name": "Immeuble Les Jasmins عمارة الياسمين",
+      "vendor_tax_id": "1663410/Y/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Extincteur CO2 5kg / مطفأة حريق 5 كغ",
+          "quantity": 4.0,
+          "unit_price": 165.0,
+          "line_total": 660.0
+        },
+        {
+          "description": "صيانة سنوية لجهاز الإنذار / Maintenance annuelle alarme",
+          "quantity": 1.0,
+          "unit_price": 240.0,
+          "line_total": 240.0
+        }
+      ],
+      "subtotal_ht": 905.0,
+      "tax_tva": 171.95,
+      "total_ttc": 1076.95
+    }
+  },
+  {
+    "doc_id": "invoice_01",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 29932.8,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (2340.000) != subtotal_ht (3340.000); diff=1000.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0101",
+      "issue_date": "2026-01-14",
+      "vendor_name": "الحريف - الوكالة المركزية",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "تطوير وحدة الفوترة",
+          "quantity": 1.0,
+          "unit_price": 850.0,
+          "line_total": 850.0
+        },
+        {
+          "description": "تكوين المستخدمين",
+          "quantity": 2.0,
+          "unit_price": 420.0,
+          "line_total": 840.0
+        },
+        {
+          "description": "دعم فني سنوي",
+          "quantity": 1.0,
+          "unit_price": 650.0,
+          "line_total": 650.0
+        }
+      ],
+      "subtotal_ht": 3340.0,
+      "tax_tva": 634.6,
+      "total_ttc": 3974.6
+    }
+  },
+  {
+    "doc_id": "invoice_02",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 27840.67,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[INVALID_TAX_ID] vendor_tax_id '3000 صفاقس' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0102",
+      "issue_date": "2026-01-22",
+      "vendor_name": "Huilerie Sfaxienne El Baraka / معرضة البركة بصفاقس",
+      "vendor_tax_id": "3000 صفاقس",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Huile d'olive vierge extra 5L / زيت زيتون بكر ممتاز 5 لتر",
+          "quantity": 12.0,
+          "unit_price": 92.5,
+          "line_total": 1110.0
+        },
+        {
+          "description": "Olives de table conditionnées / زيتون مائدة معلب",
+          "quantity": 20.0,
+          "unit_price": 14.25,
+          "line_total": 285.0
+        }
+      ],
+      "subtotal_ht": 1395.0,
+      "tax_tva": 97.65,
+      "total_ttc": 1492.65
+    }
+  },
+  {
+    "doc_id": "invoice_03",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 33048.71,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FACTURE / N° FAC-2026-0205",
+      "issue_date": "2026-02-03",
+      "vendor_name": "Entreprise Ben Salah Travaux",
+      "vendor_tax_id": "1156789/H/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Ciment Portland CEM II 50kg / إسمنت بورتالند 50 كغ",
+          "quantity": 40.0,
+          "unit_price": 18.75,
+          "line_total": 750.0
+        },
+        {
+          "description": "Acier torsadé 12mm (barre) / حديد تسليح 12 مم",
+          "quantity": 25.0,
+          "unit_price": 29.4,
+          "line_total": 735.0
+        },
+        {
+          "description": "Transport chantier / نقل إلى الحضيرة",
+          "quantity": 1.0,
+          "unit_price": 140.0,
+          "line_total": 140.0
+        }
+      ],
+      "subtotal_ht": 1625.0,
+      "tax_tva": 308.75,
+      "total_ttc": 1933.75
+    }
+  },
+  {
+    "doc_id": "invoice_04",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 27025.65,
+    "routing_status": "AUTO_APPROVED",
+    "review_reasons": [],
+    "validation_codes": [],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 1.0,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0218",
+      "issue_date": "2026-02-11",
+      "vendor_name": "Clinique El Amen مصحة الأمان",
+      "vendor_tax_id": "1390452/M/B/P/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Équipement diagnostic portable / جهاز تشخيص محمول",
+          "quantity": 2.0,
+          "unit_price": 780.0,
+          "line_total": 1560.0
+        },
+        {
+          "description": "مستلزمات طبية معقمة / Consommables stériles (lot)",
+          "quantity": 5.0,
+          "unit_price": 64.5,
+          "line_total": 322.5
+        }
+      ],
+      "subtotal_ht": 1882.5,
+      "tax_tva": 131.775,
+      "total_ttc": 2014.275
+    }
+  },
+  {
+    "doc_id": "invoice_05",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 27124.21,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1155.000) != subtotal_ht (155.000); diff=1000.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0304",
+      "issue_date": "2026-03-04",
+      "vendor_name": "Pâtisserie El Bey",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Boîtes carton personnalisées / علب كرتونية مطبوعة",
+          "quantity": 500.0,
+          "unit_price": 1.35,
+          "line_total": 675.0
+        },
+        {
+          "description": "Étiquettesadhésives rouleau / ملصقات الاصقة",
+          "quantity": 10.0,
+          "unit_price": 48.0,
+          "line_total": 480.0
+        }
+      ],
+      "subtotal_ht": 155.0,
+      "tax_tva": 219.45,
+      "total_ttc": 374.45
+    }
+  },
+  {
+    "doc_id": "invoice_06",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 33230.31,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (5977.700) + tax_tva (687.700) != total_ttc (5977.700); diff=687.700",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (5290.000) != subtotal_ht (5977.700); diff=687.700"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": true,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "FACTURE N° FAC-2026-0319",
+      "issue_date": "2026-03-19",
+      "vendor_name": "Maghreb Solar Energy / الطاقة الشمسية المغربية",
+      "vendor_tax_id": "1734890P/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Panneau photovoltaïque 550W / لوح شمسي 550 واط",
+          "quantity": 6.0,
+          "unit_price": 460.0,
+          "line_total": 2760.0
+        },
+        {
+          "description": "Onduleur hybride 5kVA / محول طاقة هجين",
+          "quantity": 1.0,
+          "unit_price": 2150.0,
+          "line_total": 2150.0
+        },
+        {
+          "description": "Câblage & pose / أسالك وتركيب",
+          "quantity": 1.0,
+          "unit_price": 380.0,
+          "line_total": 380.0
+        }
+      ],
+      "subtotal_ht": 5977.7,
+      "tax_tva": 687.7,
+      "total_ttc": 5977.7
+    }
+  },
+  {
+    "doc_id": "invoice_07",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 30713.47,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (860.000) + tax_tva (639.350) != total_ttc (1004.350); diff=495.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (3365.000) != subtotal_ht (860.000); diff=2505.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "2026-0401",
+      "issue_date": "2026-04-02",
+      "vendor_name": "مكتب إداري خشب زان",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "مكتب إداري خشب زان",
+          "quantity": 3.0,
+          "unit_price": 620.0,
+          "line_total": 1860.0
+        },
+        {
+          "description": "كرسي دوار مريح",
+          "quantity": 4.0,
+          "unit_price": 245.0,
+          "line_total": 980.0
+        },
+        {
+          "description": "ورق طباعة A4 (صندوق)",
+          "quantity": 10.0,
+          "unit_price": 52.5,
+          "line_total": 525.0
+        }
+      ],
+      "subtotal_ht": 860.0,
+      "tax_tva": 639.35,
+      "total_ttc": 1004.35
+    }
+  },
+  {
+    "doc_id": "invoice_08",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26908.76,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (80.000) + tax_tva (137.700) != total_ttc (457.700); diff=240.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1290.000) != subtotal_ht (80.000); diff=1210.000",
+      "[INVALID_TAX_ID] vendor_tax_id '6000 قابس Route de Médenine, 6000 Gabès' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "2026-0412-FA",
+      "issue_date": "2026-04-12",
+      "vendor_name": "مؤسسة الجنوب للنقل واللوجستيك",
+      "vendor_tax_id": "6000 قابس Route de Médenine, 6000 Gabès",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "نقل بضائع صفاقس - تونس",
+          "quantity": 2.0,
+          "unit_price": 540.0,
+          "line_total": 1080.0
+        },
+        {
+          "description": "تخزين ومناولة بالمستودع",
+          "quantity": 1.0,
+          "unit_price": 210.0,
+          "line_total": 210.0
+        }
+      ],
+      "subtotal_ht": 80.0,
+      "tax_tva": 137.7,
+      "total_ttc": 457.7
+    }
+  },
+  {
+    "doc_id": "invoice_09",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 25618.09,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (425.000) + tax_tva (510.150) != total_ttc (675.150); diff=260.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (2685.000) != subtotal_ht (425.000); diff=2260.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "2026-0428-FA",
+      "issue_date": "2026-04-28",
+      "vendor_name": "محلات المدينة للمالبس",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "أقمشة قطنية رجالية",
+          "quantity": 50.0,
+          "unit_price": 28.5,
+          "line_total": 1425.0
+        },
+        {
+          "description": "سراويل عمل مهنية",
+          "quantity": 30.0,
+          "unit_price": 42.0,
+          "line_total": 1260.0
+        }
+      ],
+      "subtotal_ht": 425.0,
+      "tax_tva": 510.15,
+      "total_ttc": 675.15
+    }
+  },
+  {
+    "doc_id": "invoice_10",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 27017.64,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (870.000) + tax_tva (250.000) != total_ttc (198.400); diff=921.600",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1120.000) != subtotal_ht (870.000); diff=250.000",
+      "[INVALID_TAX_ID] vendor_tax_id '1823409/G/P/C/000 Matricule Fiscal' does not match Tunisian Matricule Fiscal format NNNNNNN/X/[ABPDN]/[MCPNE]/NNN"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH",
+      "INVALID_TAX_ID"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.1667,
+    "extracted_data": {
+      "invoice_number": "FACTURE N° 2026-0507-FA",
+      "issue_date": "2026-05-07",
+      "vendor_name": "مخبز وحلويات الياسمين",
+      "vendor_tax_id": "1823409/G/P/C/000 Matricule Fiscal",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "حلويات تقليدية تونسية (كغ)",
+          "quantity": 15.0,
+          "unit_price": 58.0,
+          "line_total": 870.0
+        },
+        {
+          "description": "فطائر وخبز خاص للمناسبات",
+          "quantity": 20.0,
+          "unit_price": 12.5,
+          "line_total": 250.0
+        }
+      ],
+      "subtotal_ht": 870.0,
+      "tax_tva": 250.0,
+      "total_ttc": 198.4
+    }
+  },
+  {
+    "doc_id": "invoice_11",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 30518.03,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (2580.000) != subtotal_ht (3580.000); diff=1000.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "2026-0401",
+      "issue_date": "2026-05-19",
+      "vendor_name": "الوفاق تأمينات",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "تركيب شبكة ألياف بصرية",
+          "quantity": 1.0,
+          "unit_price": 450.0,
+          "line_total": 450.0
+        },
+        {
+          "description": "موزع شبكة Cisco 24 منفذ",
+          "quantity": 2.0,
+          "unit_price": 890.0,
+          "line_total": 1780.0
+        },
+        {
+          "description": "عقد صيانة ربع سنوي",
+          "quantity": 1.0,
+          "unit_price": 350.0,
+          "line_total": 350.0
+        }
+      ],
+      "subtotal_ht": 3580.0,
+      "tax_tva": 680.2,
+      "total_ttc": 4260.2
+    }
+  },
+  {
+    "doc_id": "invoice_12",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26906.35,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (8) * unit_price (165.000) != line_total (138.600); diff=1181.400",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (798.600) != subtotal_ht (138.600); diff=660.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.1667,
+    "extracted_data": {
+      "invoice_number": "2026-0401",
+      "issue_date": "2026-06-03",
+      "vendor_name": "التعاونية الفلاحية الخير Coopérative El Khair",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "بذور قمح صلب ممتازة (قنطار)",
+          "quantity": 8.0,
+          "unit_price": 165.0,
+          "line_total": 138.6
+        },
+        {
+          "description": "اسمدة عضوية طبيعية (كيس)",
+          "quantity": 15.0,
+          "unit_price": 44.0,
+          "line_total": 660.0
+        }
+      ],
+      "subtotal_ht": 138.6,
+      "tax_tva": 118.6,
+      "total_ttc": 257.2
+    }
+  },
+  {
+    "doc_id": "invoice_13",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26737.92,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1160.000) != subtotal_ht (160.000); diff=1000.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0614",
+      "issue_date": "2026-06-14",
+      "vendor_name": "الحريف المعهد النموذجي بصفاقس",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Vidéoprojecteur HD / جهاز عرض رقمي",
+          "quantity": 2.0,
+          "unit_price": 320.0,
+          "line_total": 640.0
+        },
+        {
+          "description": "Écran de projection mural / شاشة عرض جدارية",
+          "quantity": 2.0,
+          "unit_price": 260.0,
+          "line_total": 520.0
+        }
+      ],
+      "subtotal_ht": 160.0,
+      "tax_tva": 600.4,
+      "total_ttc": 760.4
+    }
+  },
+  {
+    "doc_id": "invoice_14",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 32214.38,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (1012.000) + tax_tva (192.280) != total_ttc (204.280); diff=1000.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0701",
+      "issue_date": "2026-07-01",
+      "vendor_name": "Société Rent Car Tunisie",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Vidange complète & filtres / تغيير الزيت والمصافي",
+          "quantity": 4.0,
+          "unit_price": 145.0,
+          "line_total": 580.0
+        },
+        {
+          "description": "Jeu de plaquettes frein / صفائح فرامل",
+          "quantity": 2.0,
+          "unit_price": 118.5,
+          "line_total": 237.0
+        },
+        {
+          "description": "Main d'œuvre mécanique / يد عاملة ميكانيكية",
+          "quantity": 3.0,
+          "unit_price": 65.0,
+          "line_total": 195.0
+        }
+      ],
+      "subtotal_ht": 1012.0,
+      "tax_tva": 192.28,
+      "total_ttc": 204.28
+    }
+  },
+  {
+    "doc_id": "invoice_15",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26059.25,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (500.000) + tax_tva (396.500) != total_ttc (446.500); diff=450.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (3050.000) != subtotal_ht (500.000); diff=2550.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0720",
+      "issue_date": "2026-07-20",
+      "vendor_name": "Groupe Industriel Atlas",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Audit fiscal annuel / تدقيق جبائي سنوي",
+          "quantity": 1.0,
+          "unit_price": 2400.0,
+          "line_total": 2400.0
+        },
+        {
+          "description": "Rédaction rapport bilingue / إعداد تقرير ثنائي اللغة",
+          "quantity": 1.0,
+          "unit_price": 650.0,
+          "line_total": 650.0
+        }
+      ],
+      "subtotal_ht": 500.0,
+      "tax_tva": 396.5,
+      "total_ttc": 446.5
+    }
+  },
+  {
+    "doc_id": "invoice_16",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 27374.75,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (3580.000) + tax_tva (748.600) != total_ttc (4688.600); diff=360.000",
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (2) * unit_price (790.000) != line_total (3580.000); diff=2000.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (3940.000) != subtotal_ht (3580.000); diff=360.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.6667,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-0808",
+      "issue_date": "2026-08-08",
+      "vendor_name": "مطعم الميناء",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Climatiseur Split 18000 BTU / مكيف هواء 18000 وحدة",
+          "quantity": 2.0,
+          "unit_price": 790.0,
+          "line_total": 3580.0
+        },
+        {
+          "description": "Installation & mise en service / تركيب وتشغيل",
+          "quantity": 2.0,
+          "unit_price": 180.0,
+          "line_total": 360.0
+        }
+      ],
+      "subtotal_ht": 3580.0,
+      "tax_tva": 748.6,
+      "total_ttc": 4688.6
+    }
+  },
+  {
+    "doc_id": "invoice_17",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": false,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26931.85,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1137.000) != subtotal_ht (137.000); diff=1000.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.3333,
+    "extracted_data": {
+      "invoice_number": "FACTURE N° FAC-2026-0825",
+      "issue_date": "2026-08-25",
+      "vendor_name": "الحريف المعهد العالي للتصرف",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Ouvrages universitaires économie / كتب جامعية في الاقتصاد",
+          "quantity": 18.0,
+          "unit_price": 36.5,
+          "line_total": 657.0
+        },
+        {
+          "description": "Dictionnaires bilingues Arabe-Français / قواميس عربي فرنسي",
+          "quantity": 10.0,
+          "unit_price": 48.0,
+          "line_total": 480.0
+        }
+      ],
+      "subtotal_ht": 137.0,
+      "tax_tva": 79.59,
+      "total_ttc": 216.59
+    }
+  },
+  {
+    "doc_id": "invoice_18",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26370.88,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[TOTAL_MISMATCH] subtotal_ht (240.000) + tax_tva (446.500) != total_ttc (2806.500); diff=2120.000",
+      "[LINE_ITEM_MATH_MISMATCH] Line 0 quantity (4) * unit_price (310.000) != line_total (240.000); diff=1000.000",
+      "[LINE_ITEM_MATH_MISMATCH] Line 1 quantity (6) * unit_price (185.000) != line_total (110.000); diff=1000.000",
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (350.000) != subtotal_ht (240.000); diff=110.000"
+    ],
+    "validation_codes": [
+      "TOTAL_MISMATCH",
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEM_MATH_MISMATCH",
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.5,
+    "extracted_data": {
+      "invoice_number": "FACT-2026-0903",
+      "issue_date": "2026-09-03",
+      "vendor_name": "Supermarché El Medina",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Boissons lactées (palette) / مشروبات حليب",
+          "quantity": 4.0,
+          "unit_price": 310.0,
+          "line_total": 240.0
+        },
+        {
+          "description": "Jus naturels assortis / عصائر طبيعية متنوعة",
+          "quantity": 6.0,
+          "unit_price": 185.0,
+          "line_total": 110.0
+        }
+      ],
+      "subtotal_ht": 240.0,
+      "tax_tva": 446.5,
+      "total_ttc": 2806.5
+    }
+  },
+  {
+    "doc_id": "invoice_19",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 26396.58,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (1775.000) != subtotal_ht (950.000); diff=825.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": false,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": false,
+      "tax_tva": false,
+      "total_ttc": false
+    },
+    "key_field_accuracy": 0.1667,
+    "extracted_data": {
+      "invoice_number": "2026-0915",
+      "issue_date": "2026-09-15",
+      "vendor_name": "الشركة الحديثة بصفاقس",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "مستلزمات كهربائية صناعية",
+          "quantity": 5.0,
+          "unit_price": 190.0,
+          "line_total": 950.0
+        },
+        {
+          "description": "كابلات نحاسية معزولة (لفة)",
+          "quantity": 3.0,
+          "unit_price": 275.0,
+          "line_total": 825.0
+        }
+      ],
+      "subtotal_ht": 950.0,
+      "tax_tva": 112.25,
+      "total_ttc": 1062.25
+    }
+  },
+  {
+    "doc_id": "invoice_20",
+    "split": "degraded",
+    "pipeline": "vlm",
+    "is_edge_case": true,
+    "schema_valid": true,
+    "schema_errors": [],
+    "raw_confidence": 0.95,
+    "latency_ms": 27031.36,
+    "routing_status": "NEEDS_REVIEW",
+    "review_reasons": [
+      "[LINE_ITEMS_SUM_MISMATCH] Sum of line_items (900.000) != subtotal_ht (905.000); diff=5.000"
+    ],
+    "validation_codes": [
+      "LINE_ITEMS_SUM_MISMATCH"
+    ],
+    "field_matches": {
+      "invoice_number": true,
+      "issue_date": true,
+      "vendor_tax_id": false,
+      "subtotal_ht": true,
+      "tax_tva": true,
+      "total_ttc": true
+    },
+    "key_field_accuracy": 0.8333,
+    "extracted_data": {
+      "invoice_number": "FAC-2026-1002",
+      "issue_date": "2026-10-02",
+      "vendor_name": "عمارة الياسمين",
+      "vendor_tax_id": "1482930/R/A/M/000",
+      "currency": "TND",
+      "line_items": [
+        {
+          "description": "Extincteur CO2 5kg / مطفأة حريق 5 كغ",
+          "quantity": 4.0,
+          "unit_price": 165.0,
+          "line_total": 660.0
+        },
+        {
+          "description": "صيانة سنوية لجهاز الإنذار / Maintenance annuelle alarme",
+          "quantity": 1.0,
+          "unit_price": 240.0,
+          "line_total": 240.0
+        }
+      ],
+      "subtotal_ht": 905.0,
+      "tax_tva": 171.95,
+      "total_ttc": 1076.95
+    }
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "invoice_number": "FAC-2026-0614",
+  "issue_date": "2026-06-14",
+  "vendor_name": "Tunisie Électronique / تونس للإلكترونيات",
+  "vendor_tax_id": "1598342/L/A/M/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "Vidéoprojecteur HD / جهاز عرض رقمي",
+      "quantity": 2.0,
+      "unit_price": 1320.0,
+      "line_total": 2640.0
+    },
+    {
+      "description": "Écran de projection mural / شاشة عرض جدارية",
+      "quantity": 2.0,
+      "unit_price": 260.0,
+      "line_total": 520.0
+    }
+  ],
+  "subtotal_ht": 3160.0,
+  "tax_tva": 600.4,
+  "total_ttc": 3760.4
+}

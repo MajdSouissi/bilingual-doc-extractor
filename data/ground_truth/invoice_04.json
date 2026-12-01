@@ -1,0 +1,24 @@
+{
+  "invoice_number": "FAC-2026-0218",
+  "issue_date": "2026-02-11",
+  "vendor_name": "Cabinet Médical Avicenne / مصحة ابن سينا",
+  "vendor_tax_id": "1390452/M/B/P/000",
+  "currency": "TND",
+  "line_items": [
+    {
+      "description": "Équipement diagnostic portable / جهاز تشخيص محمول",
+      "quantity": 2.0,
+      "unit_price": 780.0,
+      "line_total": 1560.0
+    },
+    {
+      "description": "Consommables stériles (lot) / مستلزمات طبية معقمة",
+      "quantity": 5.0,
+      "unit_price": 64.5,
+      "line_total": 322.5
+    }
+  ],
+  "subtotal_ht": 1882.5,
+  "tax_tva": 131.775,
+  "total_ttc": 2014.275
+}
